@@ -66,6 +66,7 @@ Activity 1
 https://docs.google.com/drawings/d/1guaLHKu4HPlHOXf-3tyLUzdFrcX5fQPuAd4iNXwO-ZM/edit
 
 Activity 2
+I was struggling for a bit doing the VFX. 
 
 Link to class resource guide thing: https://docs.google.com/document/d/1L_iLX4u2GuvH3esfO7PilPQzlPAVBcT6UHJst6lTWh0/edit?tab=t.0
 Section: General C# coding
