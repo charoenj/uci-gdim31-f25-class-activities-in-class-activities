@@ -61,7 +61,11 @@ Most of my contributions were through discussion as two of our group members had
 
 In class, I was able to set up my NavMesh and my terrain. (Adding this in last minute, forgot to add in this part!)
 
+### W10
+Activity 1
+https://docs.google.com/drawings/d/1guaLHKu4HPlHOXf-3tyLUzdFrcX5fQPuAd4iNXwO-ZM/edit
 
+Activity 2
 
 Link to class resource guide thing: https://docs.google.com/document/d/1L_iLX4u2GuvH3esfO7PilPQzlPAVBcT6UHJst6lTWh0/edit?tab=t.0
 Section: General C# coding
